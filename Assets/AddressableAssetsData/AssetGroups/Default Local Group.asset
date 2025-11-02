@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 9fefd6c5af5b29741b8567618fbe6ef1
+  m_SerializeEntries:
+  - m_GUID: 6b0e16c0bbc906d47a3e15d9bd9ebe09
+    m_Address: Assets/_Project/Addressables/Leaderboard.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 447e17b19f5e7bf43968c7e27366f999
+    m_Address: Assets/_Project/Prefabs/LeaderboardItem_Bronze.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 168625766d296124a93398ba129703a1
+    m_Address: Assets/_Project/Prefabs/LeaderboardItem_Default.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: afb9e6fdfff387c409e3f4f070ac0d9c
+    m_Address: Assets/_Project/Prefabs/LeaderboardItem_Diamond.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a3298e916cd4022448803801d4d6b504
+    m_Address: Assets/_Project/Prefabs/LeaderboardItem_Gold.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 975a2d590ecce484f99139fdd85432b8
+    m_Address: Assets/_Project/Prefabs/LeaderboardItem_Silver.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0442b0b51640a0843aa33ac185d134de
+    m_Address: Assets/_Project/Addressables/Hud.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Hud
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 57a0c5b0649215a4597a766f1677b00e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 11759851ac883f74ca929bc2874dc536, type: 2}
+    - {fileID: 11400000, guid: 24e1cb72208e9bf44b4e2c2b52430cc8, type: 2}

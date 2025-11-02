@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6290b61c2201ae341b0df1774f3c6f8b, type: 3}
+  m_Name: LeaderboardItemStaticData
+  m_EditorClassIdentifier: 
+  LeaderboardItems:
+  - Type: 0
+    Prefab: {fileID: 2421932198293455033, guid: 168625766d296124a93398ba129703a1, type: 3}
+    PrefabReference:
+      m_AssetGUID: 168625766d296124a93398ba129703a1
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - Type: 2
+    Prefab: {fileID: 5255901288005824258, guid: 975a2d590ecce484f99139fdd85432b8, type: 3}
+    PrefabReference:
+      m_AssetGUID: 975a2d590ecce484f99139fdd85432b8
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - Type: 1
+    Prefab: {fileID: 2609263437380764530, guid: 447e17b19f5e7bf43968c7e27366f999, type: 3}
+    PrefabReference:
+      m_AssetGUID: 447e17b19f5e7bf43968c7e27366f999
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - Type: 3
+    Prefab: {fileID: 3497220091263153759, guid: a3298e916cd4022448803801d4d6b504, type: 3}
+    PrefabReference:
+      m_AssetGUID: a3298e916cd4022448803801d4d6b504
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - Type: 4
+    Prefab: {fileID: 5775935410417468447, guid: afb9e6fdfff387c409e3f4f070ac0d9c, type: 3}
+    PrefabReference:
+      m_AssetGUID: afb9e6fdfff387c409e3f4f070ac0d9c
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
