@@ -1,10 +1,11 @@
 {
   "dependencies": {
     "com.cysharp.unitask": {
-      "version": "file:C:/Users/yaryn/Downloads/UniTask-master/UniTask-master/src/UniTask/Assets/Plugins/UniTask",
+      "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
       "depth": 0,
-      "source": "local",
-      "dependencies": {}
+      "source": "git",
+      "dependencies": {},
+      "hash": "73a63b7f672b88f7e9992f6917eb458a8cbb6fa9"
     },
     "com.unity.2d.animation": {
       "version": "7.0.9",
